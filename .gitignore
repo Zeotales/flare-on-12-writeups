@@ -1,0 +1,8 @@
+*.exe 
+*.dll 
+*.bin 
+*.7z 
+*.zip 
+*.pdf 
+__pycache__/ 
+*.pyc
