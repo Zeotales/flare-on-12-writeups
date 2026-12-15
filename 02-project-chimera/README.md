@@ -22,11 +22,11 @@
 
 4. **Authentication & Key Recovery:**
 
-&#x20;  * The inner bytecode queries the active system username via `os.getlogin()`, encodes it to bytes, and transforms each byte using `(byte ^ (idx + 42))`.
+* The inner bytecode queries the active system username via `os.getlogin()`, encodes it to bytes, and transforms each byte using `(byte ^ (idx + 42))`.
 
-&#x20;  * The resulting byte sequence is compared against a hardcoded target signature (`EXPECTED_SIGNATURE`).
+* The resulting byte sequence is compared against a hardcoded target signature (`EXPECTED_SIGNATURE`).
 
-&#x20;  * Once the expected username (`G0ld3n_Dr4g0n_R3s34rch3r` / `Lead Researcher` key) is verified, it serves as the key to decrypt `ENCRYPTED_CHIMERA_FORMULA` using **ARC4 (RC4)** and reveal the flag.
+* Once the expected username (`G0ld3n_Dr4g0n_R3s34rch3r` / `Lead Researcher` key) is verified, it serves as the key to decrypt `ENCRYPTED_CHIMERA_FORMULA` using **ARC4 (RC4)** and reveal the flag.
 
 
 
