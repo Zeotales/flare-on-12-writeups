@@ -22,21 +22,21 @@
 
 4. **Identifying Safe Coordinates:** Inspecting the map generator shows how boulders are placed across the horizontal grid:
 
-&#x20;  ```python
+```python
 
-&#x20;  for i in range(0, tiles_width):
+  for i in range(0, tiles_width):
 
-&#x20;      if i != len(LevelNames[current_level]):
+     if i != len(LevelNames[current_level]):
 
-&#x20;          boulder_layout.append(random.randint(2, max_drill_level))
+         boulder_layout.append(random.randint(2, max_drill_level))
 
-&#x20;      else:
+     else:
 
-&#x20;          boulder_layout.append(-1)
+         boulder_layout.append(-1)
 
-&#x20;  ```
+  ```
 
-&#x20;  Every column contains a boulder except the x-coordinate equal to `len(LevelNames[current_level])`.
+ Every column contains a boulder except the x-coordinate equal to `len(LevelNames[current_level])`.
 
 
 
